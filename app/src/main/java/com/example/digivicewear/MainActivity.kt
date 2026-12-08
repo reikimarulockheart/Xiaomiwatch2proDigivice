@@ -39,6 +39,8 @@ import androidx.wear.compose.material.Text
 import kotlinx.coroutines.delay
 import kotlin.math.roundToInt
 import kotlin.random.Random
+import androidx.compose.ui.graphics.drawscope.drawRect
+
 
 val LcdBg = Color(0xFF9BBC0F)
 val LcdDark = Color(0xFF0F380F)
@@ -64,7 +66,9 @@ SAKUYAMON("SAKUYAMON", 2500, 50, 100),
     // 3. Jalur Lopmon, Impmon, Lilithmon
     LOPMON("LOPMON", 100, 8, 20),
     IMPMON("IMPMON", 350, 16, 36),
-    LILITHMON("LILITHMON", 1800, 45, 95)
+    LILITHMON("LILITHMON", 1800, 45, 95),
+   
+    BEELZEMON("BEELZEMON", 2200, 48, 98)
 }
 
 fun triggerVibrate(context: Context, isEvolution: Boolean = false) {
